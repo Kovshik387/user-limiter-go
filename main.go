@@ -11,8 +11,11 @@ import (
 )
 
 func run(args []string) int {
+	if len(args) == 1 && args[0] == "--relay-guard" {
+		return guardMain()
+	}
 	if len(args) > 1 || (len(args) == 1 && args[0] != "--test-telegram") {
-		log.Print("Usage: user-limiter [--test-telegram]")
+		log.Print("Usage: user-limiter [--test-telegram|--relay-guard]")
 		return 2
 	}
 	testTelegram := len(args) == 1

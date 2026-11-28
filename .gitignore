@@ -1,6 +1,7 @@
 .env
 .env.*
 !.env.example
+/guard.env
 /user-limiter
 /user-limiter.exe
 *.test

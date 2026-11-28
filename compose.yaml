@@ -1,0 +1,16 @@
+services:
+  limiter:
+    build: .
+    image: marzban-user-limiter:local
+    network_mode: host
+    env_file:
+      - .env
+    restart: unless-stopped
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true

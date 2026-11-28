@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+/user-limiter
+/user-limiter.exe
+*.test
+coverage.out
+*.log
+*.db
+*.sqlite*
+config.local.*
